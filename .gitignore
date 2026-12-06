@@ -33,7 +33,9 @@ override.tf.json
 # Python
 __pycache__/
 
-# Scratch
+# Generated or local working files
+build/
+dist/
 tmp/
 
 # Claude Code: personal settings. .claude/launch.json is shared.
