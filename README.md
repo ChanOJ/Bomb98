@@ -49,6 +49,14 @@ at Infomaniak.
 
 Pages that list or describe people end with a small footer, "To be removed from this page, contact me." (a `mailto:` link). `scripts/add_removal_note.py` adds it to the pages it lists (idempotent; `--check` reports pages that lack it).
 
+## Preview
+
+`.shtml` pages must be served as HTML (and the applets need Range requests), so `python3 -m http.server` is not enough:
+
+```bash
+npx http-server site -p 3478 -a 0.0.0.0
+```
+
 ## Deploying
 
 - **Website**: push a change under `site/` to `main` → workflow *Website: deploy*
