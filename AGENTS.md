@@ -5,5 +5,3 @@ window (`site/index.htm`: OS-style frames, `?os=` and `?device=` overrides, titl
 landscape) is the pattern reused by [Made99](../Made99) (`site/site.html`).
 
 - Modernising and previewing (applets, `.shtml`, CheerpJ): skill `bunny-old-site`.
-- The deployed site was not checked after the merges of 2026-11-23 (iframe, applets, archive
-  list): check the live pages before relying on them.
