@@ -38,8 +38,8 @@ build/
 dist/
 tmp/
 
-# Claude Code: personal settings. .claude/launch.json is shared.
-.claude/settings.local.json
+# Harness files: never committed (setup and preview commands are in the README).
+.claude/
 
 # Local working files (PSD, drafts), not part of the site
 /#work/
